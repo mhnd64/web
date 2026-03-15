@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- مرحبًا بك في الدرس الأول! هنا نحدد أن هذا المستند هو صفحة HTML5 -->
+<html lang="en" dir="ltr">
+<!-- هذا هو العنصر الجذري للصفحة، نحدد فيه اللغة الإنجليزية واتجاه النص من اليسار لليمين -->
+<head>
+    <!-- في قسم الرأس، نضع المعلومات التعريفية والبيانات الوصفية للصفحة -->
+    <meta charset="UTF-8">
+    <!-- نستخدم ترميز UTF-8 لدعم جميع الأحرف واللغات بشكل صحيح -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- هذا السطر مهم جدًا لجعل الصفحة متجاوبة مع أحجام الشاشات المختلفة، مثل الهواتف والأجهزة اللوحية -->
+    <title>HTML Page</title>
+    <!-- هنا نضع عنوان الصفحة الذي سيظهر في علامة تبويب المتصفح -->
+    <link rel="stylesheet" href="style.css">
+    <!-- وأخيرًا، نربط صفحة الأنماط الخارجية (CSS) لتنسيق عناصر الصفحة -->
+</head>
+<body>
+    <!-- هذا هو جسم الصفحة، كل ما تراه في المتصفح يتم وضعه هنا -->
+
+    <header>
+        <!-- نبدأ برأس الصفحة، وهو يحتوي عادةً على العنوان الرئيسي وشريط التنقل -->
+        <h1>Main Page Title</h1>
+        <nav>
+            <!-- شريط التنقل (Navigation) يحتوي على روابط سريعة لأقسام الموقع -->
+            <a href="dd.html">Home</a> | <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- هنا يبدأ المحتوى الرئيسي والأساسي للصفحة -->
+        <section id="introduction">
+            <!-- نستخدم "قسم" لتقسيم المحتوى إلى أجزاء منطقية، هذا هو قسم المقدمة -->
+            <h2>Introduction</h2>
+            <p>Explain <a href="about.html">about this site</a>.</p>
+            <p>Visit <a href="https://www.youtube.com/watch?v=EqJHHaUq408">❤️</a> to HAVE FUN!!!</p>
+        </section>
+
+        <section id="media">
+            <!-- قسم آخر مخصص لعرض الوسائط مثل الصور والفيديو -->
+            <h3>Illustrative Image</h3>
+            <p> my photo</p>
+            <img src="../1.jpg" alt="Image 1.jpg from the desktop">
+            <!-- عنصر الصورة، "src" هو مصدر الصورة و "alt" هو نص بديل يظهر إذا لم يتم تحميل الصورة -->
+        </section>
+
+        <article id="data-section">
+            <!-- "مقال" هو عنصر مخصص للمحتوى المستقل بذاته، مثل منشور مدونة أو قسم بيانات متكامل -->
+            <h2>Data Section</h2>
+            <section id="data-table">
+                <!-- قسم فرعي داخل المقال لعرض جدول بيانات -->
+                <h3>Data Table</h3>
+                <table>
+                    <!-- نبدأ بإنشاء جدول لعرض البيانات بشكل منظم -->
+                    <thead>
+                        <!-- رأس الجدول يحتوي على أسماء الأعمدة -->
+                        <tr>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>City</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- جسم الجدول يحتوي على البيانات الفعلية -->
+                        <tr>
+                            <td>Ahmed Abdullah</td>
+                            <td>28</td>
+                            <td>Riyadh</td>
+                        </tr>
+                        <tr>
+                            <td>Sara Mohammed</td>
+                            <td>34</td>
+                            <td>Jeddah</td>
+                        </tr>
+                         <tr>
+                            <td>Ali Hassan</td>
+                            <td>22</td>
+                            <td>Dammam</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="contact-form">
+                <!-- قسم فرعي آخر داخل المقال لنموذج الاتصال -->
+                <h3>Contact Form</h3>
+                <form action="#" method="post">
+                    <!-- هذا نموذج يسمح للمستخدم بإدخال وإرسال البيانات -->
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name here..." required>
+                        <!-- حقل لإدخال نص، "required" يعني أن هذا الحقل إجباري -->
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="example@example.com" required>
+                        <!-- حقل مخصص لإدخال البريد الإلكتروني، يقوم بالتحقق من صحة الصيغة -->
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+                        <!-- حقل مخصص لكلمات المرور، يخفي الأحرف عند الكتابة -->
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="subscribe" checked> I agree to the terms and conditions
+                            <!-- مربع اختيار للموافقة، "checked" يعني أنه محدد مسبقًا -->
+                        </label>
+                    </div>
+                    <input type="submit" value="Send Data">
+                    <!-- زر الإرسال الذي يقوم بإرسال بيانات النموذج -->
+                </form>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <!-- وأخيرًا، تذييل الصفحة، يحتوي عادةً على معلومات حقوق النشر أو روابط إضافية -->
+        <p>&copy; Engineer</p>
+    </footer>
+
+</body>
+</html>
